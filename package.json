@@ -3,6 +3,16 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
+  "frame": {
+    "name": "DeFi Scanner",
+    "version": "1",
+    "iconUrl": "https://defi-scanner.vercel.app/icon.png",
+    "homeUrl": "https://defi-scanner.vercel.app",
+    "imageUrl": "https://defi-scanner.vercel.app/image.png",
+    "buttonTitle": "Analyze DeFi Risks",
+    "splashImageUrl": "https://defi-scanner.vercel.app/splash.png",
+    "splashBackgroundColor": "#0d1117"
+  },
   "scripts": {
     "dev": "vite",
     "build": "vite build",

@@ -1,0 +1,18 @@
+{
+  "accountAssociation": {
+    "header": "eyJmaWQiOjIzNjY2OSwidHlwZSI6ImN1c3RvZHkiLCJrZXkiOiIweDY3MTQ2YzBDYmE4ODEwQ0U5OGFFMjE4MGU0RmExRWNBMjAxYzhGNTYifQ",
+    "payload": "eyJkb21haW4iOiJkZWZpLXNjYW5uZXIudmVyY2VsLmFwcCJ9",
+    "signature": "WdUz7nmRnlobCEuBiilR5FrxyUN+uD914qcVUK1fXbQl1jSogGjl6Qun3bkgj//vuqozzfvQ9qYl7pQ1wKoDnBs="
+  },
+  "frame": {
+    "version": "1",
+    "name": "DeFi Scanner",
+    "iconUrl": "https://defi-scanner.vercel.app/icon.png",
+    "homeUrl": "https://defi-scanner.vercel.app",
+    "imageUrl": "https://defi-scanner.vercel.app/image.png",
+    "buttonTitle": "Analyze DeFi Risks",
+    "splashImageUrl": "https://defi-scanner.vercel.app/splash.png",
+    "splashBackgroundColor": "#0d1117",
+    "webhookUrl": "https://defi-scanner.vercel.app/api/webhook"
+  }
+}
