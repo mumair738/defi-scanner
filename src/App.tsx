@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useEffect } from "react";
 import { WagmiConfig, createConfig, http } from "wagmi";
 import { base } from "wagmi/chains";
 import { createAppKit } from "@reown/appkit";
@@ -16,25 +16,6 @@ const config = createConfig({
   chains: [base],
   transports: {
     [base.id]: http("https://mainnet.base.org"),
-  },
-});
-
-// ✅ Initialize Reown AppKit — official structure
-createAppKit({
-  projectId: "c092d36d61a6487965eff5675a6fb8f5",
-  networks: [base],
-  metadata: {
-    name: "DeFi Scanner",
-    description: "DeFi risk and builder analyzer",
-    url: "https://defi-scanner.vercel.app",
-    icons: ["https://walletconnect.com/walletconnect-logo.png"],
-  },
-  features: {
-    email: false, // optional login via email
-    socials: ["farcaster", "google"], // optional: show social logins
-  },
-  themeVariables: {
-    "--w3m-accent": "#00b3ff",
   },
 });
 
@@ -73,6 +54,23 @@ function Sidebar() {
 }
 
 export default function App() {
+  useEffect(() => {
+    // ✅ Initialize Reown AppKit after component mounts
+    createAppKit({
+      projectId: "c092d36d61a6487965eff5675a6fb8f5",
+      networks: [base],
+      metadata: {
+        name: "DeFi Scanner",
+        description: "DeFi risk and builder analyzer",
+        url: "https://defi-scanner.vercel.app",
+        icons: ["https://walletconnect.com/walletconnect-logo.png"],
+      },
+      themeVariables: {
+        "--w3m-accent": "#00b3ff",
+      },
+    });
+  }, []);
+
   return (
     <WagmiConfig config={config}>
       <div className="flex">

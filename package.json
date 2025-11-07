@@ -19,10 +19,12 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@esbuild-plugins/node-globals-polyfill": "^0.2.3",
     "@reown/appkit": "^1.0.0",
     "@vitejs/plugin-react": "^5.1.0",
     "@walletconnect/modal": "^2.7.0",
     "axios": "^1.13.2",
+    "buffer": "^6.0.3",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "react-router-dom": "^6.21.1",
