@@ -80,4 +80,4 @@ VITE_ETHERSCAN_API_KEY=your_optional_etherscan_key
 
 Run the development server
 
-npm run dev
+npm run
