@@ -1,54 +1,83 @@
 # defi-scanner
-DeFi Sight - Advanced Risk Analyzer
-DeFi Sight is a comprehensive risk analysis dashboard designed to empower decentralized finance (DeFi) users. It provides real-time insights into your portfolio, helping you identify and mitigate risks such as potential liquidations, rug pulls, and smart contract vulnerabilities. By connecting your wallet, you get a holistic view of your positions across different protocols, enabling you to make informed decisions and protect your digital assets.
+# 🔍 DeFi Scanner — Advanced Risk & Builder Analyzer  
 
-Key Features
-Risk Dashboard: At-a-glance overview of your portfolio's overall health with a dynamic risk score, liquidation watch, and alerts for high-risk tokens and vulnerable contracts.
-Position Monitoring: In-depth analysis of your lending and borrowing positions, tracking crucial metrics like health factor and liquidation price.
-Token Analyzer: Scan any token contract to detect potential "rug pull" characteristics, including liquidity lock status and holder concentration.
-Smart Contract Scanner: Evaluate smart contracts for security vulnerabilities, audit history, and source code verification status.
-Seamless Wallet Integration: Connect securely with your favorite wallet using WalletConnect & Wagmi to fetch and analyze your live on-chain data.
-Built With
-This project is built with modern web technologies, ensuring a fast, responsive, and reliable user experience.
+**DeFi Scanner** is a next-generation decentralized finance (DeFi) analytics dashboard built for the **Base** network.  
+It provides **real-time risk insights**, **contract vulnerability scanning**, and **builder leaderboard integration** via **Reown AppKit (WalletConnect)**.  
 
-Frontend: React
-Build Tool: Vite
-Language: TypeScript
-Styling: Tailwind CSS
-UI Components: shadcn/ui
-Blockchain Interaction: Wagmi & Viem
-Wallet Connectivity: @reown/appkit (WalletConnect)
-Charting: Recharts
-Getting Started
-To get a local copy up and running, follow these simple steps.
+By connecting your wallet, you can view and monitor your on-chain positions, token safety scores, and builder rewards — all from a single elegant interface.  
 
-Prerequisites
-Make sure you have Node.js and npm installed on your machine.
+---
 
-Node.js (v18 or later recommended)
-npm
-Installation & Setup
-Clone the repository:
+## 🚀 Key Features  
 
-git clone <YOUR_GIT_URL>
-cd akin-tunde-safe-defi-sight
-Install NPM packages:
+### 🧭 Risk Dashboard  
+At-a-glance overview of your portfolio’s overall health with a dynamic **risk score**, **liquidation alerts**, and **real-time wallet metrics**.
+
+### 💼 Position Monitoring  
+View your **lending and borrowing positions**, with health factor tracking, collateral ratios, and liquidation thresholds.
+
+### 🪙 Token Analyzer  
+Input any token contract address to instantly analyze potential **rug pull risks**, liquidity lock status, and holder distribution.
+
+### 🔒 Smart Contract Scanner  
+Check any smart contract for **audit history**, **verification status**, and possible **security vulnerabilities** using on-chain data.
+
+### 🔔 Risk Alerts  
+Automatically get notified when risk levels change for your tracked assets or protocols.
+
+### 🧰 Builder Leaderboard Integration  
+Integrated directly with **Reown Builder API**, displaying your **Builder Score**, **global rank**, and **WalletConnect x Base reward eligibility**.
+
+### 🔗 Seamless Wallet Integration  
+Powered by **Reown AppKit (@reown/appkit)** and **Wagmi + Viem**, DeFi Scanner securely connects with your favorite wallets using **WalletConnect v2**.
+
+---
+
+## 🛠️ Built With  
+
+| Category | Technology |
+|-----------|-------------|
+| **Frontend Framework** | React + Vite |
+| **Language** | TypeScript |
+| **Styling** | Tailwind CSS |
+| **UI Library** | shadcn/ui |
+| **Blockchain Interaction** | Wagmi & Viem |
+| **Wallet Connectivity** | Reown AppKit (WalletConnect) |
+| **Charting** | Recharts |
+| **Deployment** | Vercel Cloud |
+
+---
+
+## ⚙️ Getting Started  
+
+### ✅ Prerequisites  
+Make sure you have the following installed:  
+- **Node.js** (v18 or later recommended)  
+- **npm** (comes with Node.js)
+
+---
+
+### 🧩 Installation & Setup  
+
+1. **Clone the repository**  
+   ```bash
+   git clone https://github.com/mumair738/defi-scanner.git
+   cd defi-scanner
+
+
+Install dependencies
 
 npm install
-Set up environment variables: Create a .env file in the root of the project by copying the example file:
 
-cp .env.example .env
-You will need to add the following keys:
 
-VITE_REOWN_PROJECT_ID: Your Project ID from WalletConnect Cloud.
-VITE_ETHERSCAN_API_KEY: Your API key from Etherscan (Optional, for enhanced on-chain data).
-Run the development server:
+Set up environment variables
+Create a .env file in the project root:
+
+VITE_REOWN_PROJECT_ID=
+VITE_REOWN_API_URL=https://api.reown.com/v1
+VITE_ETHERSCAN_API_KEY=your_optional_etherscan_key
+
+
+Run the development server
 
 npm run dev
-Application Pages
-/ (Dashboard): The main overview page showing the portfolio risk score, liquidation watch, high-risk tokens, and vulnerable contracts.
-/positions: A detailed list of the user's current DeFi positions with risk analysis for each.
-/token-analyzer: A tool to input a token contract address and receive an analysis of its potential risks.
-/contract-scanner: A utility to scan a smart contract address for audits, vulnerabilities, and verification status.
-/alerts: A center for notifications regarding changes in risk levels for the user's positions.
-/settings: A page for managing user preferences (currently a placeholder).
